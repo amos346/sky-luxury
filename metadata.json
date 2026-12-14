@@ -1,0 +1,8 @@
+{
+  "name": "Sky City Luxury Light",
+  "description": "Minimalist architectural chandeliers, bespoke crystal and brass luminaires, and precision electrical engineering by Sky City Luxury Light.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
